@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# Starlette's clean-environment TestClient dependencies.
+httpcore2==2.10.0
+httpx2==2.10.0
+truststore==0.10.4
